@@ -1,10 +1,16 @@
-# 株式会社REIVO
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reivo-inc/.github/main/profile/assets/reivo-logo-dark.png">
+    <img src="https://raw.githubusercontent.com/reivo-inc/.github/main/profile/assets/reivo-logo.png" alt="REIVO" width="360">
+  </picture>
+</p>
 
-**不動産取引に、新しい知能を。**
+# REIVO Inc.
 
-査定依頼から決済まで、売買仲介の業務を一つのシステムで。
-株式会社REIVO は、不動産売買仲介の業務を支えるシステムを開発・提供しています。
+**Bringing new intelligence to real estate transactions.**
 
-- ウェブサイト: https://www.reivo.jp
-- お問い合わせ: https://www.reivo.jp/contact/
-- 所在地: 〒650-0003 兵庫県神戸市中央区山本通 1 丁目 7-9 Boomin Kitano 5F
+REIVO builds software for real estate sales brokerages in Japan. From the first valuation request through to closing, brokerage teams run their work in a single system.
+
+- Website: https://www.reivo.jp
+- Contact: https://www.reivo.jp/contact/
+- Location: Kobe, Hyogo, Japan
